@@ -2,5 +2,4 @@
 
 - [Home](https://github.com/Minionguyjpro/Windows_All-In-One_Tool/wiki)
 - [Features](https://github.com/Minionguyjpro/Windows_All-In-One_Tool/wiki/Features)
-- 
-- 
+- [Download](https://github.com/Minionguyjpro/Windows_All-In-One_Tool/releases/latest/download/Windows_All-In-One_Tool.bat)
